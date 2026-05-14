@@ -7,7 +7,7 @@ app.use(express.json());
 // Temporary RAM to hold messages for 5 seconds
 const messageBuffer = {}; 
 
-// Health check endpoint so Render knows the server is alive
+// Health check endpoin so Render knows the server is alive
 app.get('/', (req, res) => {
     res.send('🛡️ NodeShield Engine is live.');
 });
